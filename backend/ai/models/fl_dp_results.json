@@ -1,0 +1,274 @@
+{
+  "generated_at": "2026-12-05T08:50:29.911414+00:00",
+  "dataset": "APTOS 2019 Blindness Detection (Partitioned into 3 Simulated Hospital Clients)",
+  "is_simulated_federation": true,
+  "model_version": "dr-mobilenetv2-aptos2019-v1.0-fedavg-head",
+  "client_summary": [
+    {
+      "client_name": "Hospital 1 (Simulated)",
+      "is_simulated": true,
+      "local_samples": 855,
+      "class_distribution": {
+        "No DR": 414,
+        "Mild": 80,
+        "Moderate": 249,
+        "Severe": 39,
+        "Proliferative DR": 73
+      }
+    },
+    {
+      "client_name": "Hospital 2 (Simulated)",
+      "is_simulated": true,
+      "local_samples": 854,
+      "class_distribution": {
+        "No DR": 425,
+        "Mild": 100,
+        "Moderate": 208,
+        "Severe": 54,
+        "Proliferative DR": 67
+      }
+    },
+    {
+      "client_name": "Hospital 3 (Simulated)",
+      "is_simulated": true,
+      "local_samples": 854,
+      "class_distribution": {
+        "No DR": 424,
+        "Mild": 79,
+        "Moderate": 242,
+        "Severe": 42,
+        "Proliferative DR": 67
+      }
+    }
+  ],
+  "fedavg_rounds": [
+    {
+      "round_number": 1,
+      "global_accuracy": 0.7182,
+      "global_macro_f1": 0.5684,
+      "global_loss": 0.7097,
+      "clients": [
+        {
+          "client_name": "Hospital 1 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 855,
+          "local_loss": 0.3471,
+          "local_accuracy": 0.8994,
+          "local_macro_f1": 0.8409
+        },
+        {
+          "client_name": "Hospital 2 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 854,
+          "local_loss": 0.392,
+          "local_accuracy": 0.8665,
+          "local_macro_f1": 0.804
+        },
+        {
+          "client_name": "Hospital 3 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 854,
+          "local_loss": 0.5932,
+          "local_accuracy": 0.7564,
+          "local_macro_f1": 0.6378
+        }
+      ],
+      "aggregation_method": "FedAvg (Weighted Parameter Averaging)",
+      "raw_images_shared": false
+    },
+    {
+      "round_number": 2,
+      "global_accuracy": 0.7855,
+      "global_macro_f1": 0.6081,
+      "global_loss": 0.5928,
+      "clients": [
+        {
+          "client_name": "Hospital 1 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 855,
+          "local_loss": 0.2567,
+          "local_accuracy": 0.9263,
+          "local_macro_f1": 0.8824
+        },
+        {
+          "client_name": "Hospital 2 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 854,
+          "local_loss": 0.2625,
+          "local_accuracy": 0.9215,
+          "local_macro_f1": 0.8722
+        },
+        {
+          "client_name": "Hospital 3 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 854,
+          "local_loss": 0.2697,
+          "local_accuracy": 0.9192,
+          "local_macro_f1": 0.8585
+        }
+      ],
+      "aggregation_method": "FedAvg (Weighted Parameter Averaging)",
+      "raw_images_shared": false
+    },
+    {
+      "round_number": 3,
+      "global_accuracy": 0.7418,
+      "global_macro_f1": 0.5836,
+      "global_loss": 0.6674,
+      "clients": [
+        {
+          "client_name": "Hospital 1 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 855,
+          "local_loss": 0.2206,
+          "local_accuracy": 0.9474,
+          "local_macro_f1": 0.9214
+        },
+        {
+          "client_name": "Hospital 2 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 854,
+          "local_loss": 0.3916,
+          "local_accuracy": 0.8525,
+          "local_macro_f1": 0.7925
+        },
+        {
+          "client_name": "Hospital 3 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 854,
+          "local_loss": 0.3704,
+          "local_accuracy": 0.8525,
+          "local_macro_f1": 0.7657
+        }
+      ],
+      "aggregation_method": "FedAvg (Weighted Parameter Averaging)",
+      "raw_images_shared": false
+    },
+    {
+      "round_number": 4,
+      "global_accuracy": 0.7273,
+      "global_macro_f1": 0.5591,
+      "global_loss": 0.6858,
+      "clients": [
+        {
+          "client_name": "Hospital 1 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 855,
+          "local_loss": 0.2157,
+          "local_accuracy": 0.945,
+          "local_macro_f1": 0.9197
+        },
+        {
+          "client_name": "Hospital 2 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 854,
+          "local_loss": 0.3642,
+          "local_accuracy": 0.8653,
+          "local_macro_f1": 0.8054
+        },
+        {
+          "client_name": "Hospital 3 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 854,
+          "local_loss": 0.3905,
+          "local_accuracy": 0.8454,
+          "local_macro_f1": 0.7406
+        }
+      ],
+      "aggregation_method": "FedAvg (Weighted Parameter Averaging)",
+      "raw_images_shared": false
+    },
+    {
+      "round_number": 5,
+      "global_accuracy": 0.7727,
+      "global_macro_f1": 0.5748,
+      "global_loss": 0.6187,
+      "clients": [
+        {
+          "client_name": "Hospital 1 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 855,
+          "local_loss": 0.1928,
+          "local_accuracy": 0.9497,
+          "local_macro_f1": 0.9226
+        },
+        {
+          "client_name": "Hospital 2 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 854,
+          "local_loss": 0.1899,
+          "local_accuracy": 0.9578,
+          "local_macro_f1": 0.944
+        },
+        {
+          "client_name": "Hospital 3 (Simulated)",
+          "is_simulated": true,
+          "local_sample_count": 854,
+          "local_loss": 0.2305,
+          "local_accuracy": 0.9239,
+          "local_macro_f1": 0.8646
+        }
+      ],
+      "aggregation_method": "FedAvg (Weighted Parameter Averaging)",
+      "raw_images_shared": false
+    }
+  ],
+  "dp_mechanism": {
+    "name": "DP-SGD with Per-Sample Gradient Clipping & Gaussian Noise (FedAvg)",
+    "accounting": "Subsampled Gaussian R\u00e9nyi Differential Privacy (RDP) converted to (epsilon, delta)-DP",
+    "delta": 1e-05,
+    "clip_norm": 2.0,
+    "experiments": [
+      {
+        "noise_multiplier": 0.0,
+        "clip_norm": null,
+        "delta": 1e-05,
+        "epsilon": null,
+        "privacy_label": "Non-private (sigma=0)",
+        "test_accuracy": 0.7491,
+        "test_macro_f1": 0.5949,
+        "test_loss": 0.6477
+      },
+      {
+        "noise_multiplier": 0.5,
+        "clip_norm": 2.0,
+        "delta": 1e-05,
+        "epsilon": 6.28,
+        "privacy_label": "epsilon=6.28, delta=1e-5",
+        "test_accuracy": 0.7382,
+        "test_macro_f1": 0.3265,
+        "test_loss": 0.8144
+      },
+      {
+        "noise_multiplier": 0.8,
+        "clip_norm": 2.0,
+        "delta": 1e-05,
+        "epsilon": 3.765,
+        "privacy_label": "epsilon=3.77, delta=1e-5",
+        "test_accuracy": 0.7364,
+        "test_macro_f1": 0.3255,
+        "test_loss": 0.8174
+      },
+      {
+        "noise_multiplier": 1.2,
+        "clip_norm": 2.0,
+        "delta": 1e-05,
+        "epsilon": 2.451,
+        "privacy_label": "epsilon=2.45, delta=1e-5",
+        "test_accuracy": 0.7382,
+        "test_macro_f1": 0.3265,
+        "test_loss": 0.8454
+      },
+      {
+        "noise_multiplier": 1.8,
+        "clip_norm": 2.0,
+        "delta": 1e-05,
+        "epsilon": 1.608,
+        "privacy_label": "epsilon=1.61, delta=1e-5",
+        "test_accuracy": 0.7364,
+        "test_macro_f1": 0.3255,
+        "test_loss": 0.8606
+      }
+    ]
+  }
+}

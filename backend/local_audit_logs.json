@@ -1,0 +1,203 @@
+[
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "image_upload",
+    "resource_type": "retinal_images",
+    "record_id": "38d4f7b0-28a2-40d9-8b91-9973f549736d",
+    "outcome": "success",
+    "details": {
+      "eye_side": "OD",
+      "source": "camera"
+    },
+    "id": "local-15",
+    "created_at": "2026-12-05T13:22:14.590190+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "report_emailed",
+    "resource_type": "reports",
+    "record_id": "8e6c5188-a25f-4d1a-8cad-0a8217e1f6a5",
+    "outcome": "success",
+    "details": {
+      "examination_id": "aca1d5dd-6cbb-4fdb-b284-d37e36de74fa",
+      "delivery_mode": "attachment"
+    },
+    "id": "local-14",
+    "created_at": "2026-12-05T13:15:40.023381+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "ai_prediction",
+    "resource_type": "predictions",
+    "record_id": "fea0109e-2b3f-4548-9372-9bcc8d09bbb0",
+    "outcome": "success",
+    "details": {
+      "eye_side": "OS",
+      "grade": 4,
+      "model": "dr-mobilenetv2-aptos2019-v1.0"
+    },
+    "id": "local-13",
+    "created_at": "2026-12-05T12:32:28.629615+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "ai_prediction",
+    "resource_type": "predictions",
+    "record_id": "a1400b92-8bde-4d72-8c0b-58e5e92ee96f",
+    "outcome": "success",
+    "details": {
+      "eye_side": "OD",
+      "grade": 4,
+      "model": "dr-mobilenetv2-aptos2019-v1.0"
+    },
+    "id": "local-12",
+    "created_at": "2026-12-05T12:32:24.285851+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "image_upload",
+    "resource_type": "retinal_images",
+    "record_id": "e7081408-b51a-4331-ae1f-0f410bbce5da",
+    "outcome": "success",
+    "details": {
+      "eye_side": "OS",
+      "source": "camera"
+    },
+    "id": "local-11",
+    "created_at": "2026-12-05T12:31:44.247615+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "ai_prediction",
+    "resource_type": "predictions",
+    "record_id": "a1400b92-8bde-4d72-8c0b-58e5e92ee96f",
+    "outcome": "success",
+    "details": {
+      "eye_side": "OD",
+      "grade": 4,
+      "model": "dr-mobilenetv2-aptos2019-v1.0"
+    },
+    "id": "local-10",
+    "created_at": "2026-12-05T12:30:35.895171+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "image_delete",
+    "resource_type": "retinal_images",
+    "record_id": "0b223abc-7e40-474a-af5c-88f77b8196ca",
+    "outcome": "success",
+    "details": {},
+    "id": "local-9",
+    "created_at": "2026-12-05T12:30:26.666006+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "image_upload",
+    "resource_type": "retinal_images",
+    "record_id": "38d4f7b0-28a2-40d9-8b91-9973f549736d",
+    "outcome": "success",
+    "details": {
+      "eye_side": "OD",
+      "source": "camera"
+    },
+    "id": "local-8",
+    "created_at": "2026-12-05T12:20:05.954371+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "report_generate",
+    "resource_type": "reports",
+    "record_id": "61e318b7-c572-417c-b12c-fc45f9a0bc31",
+    "outcome": "success",
+    "details": {
+      "examination_id": "aca1d5dd-6cbb-4fdb-b284-d37e36de74fa"
+    },
+    "id": "local-7",
+    "created_at": "2026-12-05T12:16:38.862370+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "report_generate",
+    "resource_type": "reports",
+    "record_id": "c64b5019-358f-4ec9-bf28-f9d9c0c2c32b",
+    "outcome": "success",
+    "details": {
+      "examination_id": "a81425aa-c10c-4d8c-aea4-8d0d135c0e2f"
+    },
+    "id": "local-6",
+    "created_at": "2026-12-05T12:16:21.556712+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "report_generate",
+    "resource_type": "reports",
+    "record_id": "3f652b21-24e9-406f-ac7c-4bca4776a04a",
+    "outcome": "success",
+    "details": {
+      "examination_id": "aca1d5dd-6cbb-4fdb-b284-d37e36de74fa"
+    },
+    "id": "local-5",
+    "created_at": "2026-12-05T12:16:20.955272+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "image_upload",
+    "resource_type": "retinal_images",
+    "record_id": "0b223abc-7e40-474a-af5c-88f77b8196ca",
+    "outcome": "success",
+    "details": {
+      "eye_side": "OS",
+      "source": "upload"
+    },
+    "id": "local-4",
+    "created_at": "2026-12-05T12:14:50.844225+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "image_upload",
+    "resource_type": "retinal_images",
+    "record_id": "38d4f7b0-28a2-40d9-8b91-9973f549736d",
+    "outcome": "success",
+    "details": {
+      "eye_side": "OD",
+      "source": "upload"
+    },
+    "id": "local-3",
+    "created_at": "2026-12-05T12:07:21.875313+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "examination_create",
+    "resource_type": "examinations",
+    "record_id": "aca1d5dd-6cbb-4fdb-b284-d37e36de74fa",
+    "outcome": "success",
+    "details": {},
+    "id": "local-2",
+    "created_at": "2026-12-05T12:06:41.536485+00:00"
+  },
+  {
+    "user_id": "d260d9a9-d8e5-473f-ba10-ad51f0804833",
+    "auth_user_id": "5e06ec35-fad8-4337-bc63-0310989e5cd1",
+    "action": "examination_create",
+    "resource_type": "examinations",
+    "record_id": "a81425aa-c10c-4d8c-aea4-8d0d135c0e2f",
+    "outcome": "success",
+    "details": {},
+    "id": "local-1",
+    "created_at": "2026-12-05T12:06:38.076018+00:00"
+  }
+]
