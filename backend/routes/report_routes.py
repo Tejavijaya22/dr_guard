@@ -225,3 +225,50 @@ def download_report(report_id):
         return jsonify({"error": "Report file unavailable in storage."}), 404
     except SupabaseServiceError as exc:
         return jsonify({"error": str(exc)}), exc.status_code
+
+
+@report_bp.route("/<report_id>", methods=["DELETE"])
+@require_auth
+def delete_report(report_id):
+    use_srv = supabase_client.has_service_role
+    try:
+        rows = supabase_client.query_table(
+            "reports",
+            params={"id": f"eq.{report_id}", "select": "*"},
+            jwt_token=g.jwt_token,
+            use_service=use_srv,
+        )
+        if not rows:
+            return jsonify({"error": "Report not found."}), 404
+        rep = rows[0]
+        if rep["patient_id"] != g.profile["id"] and g.profile["role"] != "admin":
+            return jsonify({"error": "You are not authorized to delete this report."}), 403
+
+        supabase_client.delete_storage_file(
+            "pdf-reports", rep["storage_path"], jwt_token=g.jwt_token, use_service=use_srv
+        )
+        local_file = os.path.join(Config.REPORTS_FOLDER, rep["storage_path"].replace("/", os.sep))
+        if os.path.exists(local_file):
+            try:
+                os.remove(local_file)
+            except OSError:
+                pass
+
+        supabase_client.delete_rows(
+            "reports",
+            {"id": f"eq.{report_id}"},
+            jwt_token=g.jwt_token,
+            use_service=use_srv,
+        )
+        log_audit_event(
+            action="report_delete",
+            outcome="success",
+            user_profile_id=g.profile["id"],
+            auth_user_id=g.auth_user["id"],
+            resource_type="reports",
+            record_id=report_id,
+            jwt_token=g.jwt_token,
+        )
+        return jsonify({"deleted": True, "report_id": report_id}), 200
+    except SupabaseServiceError as exc:
+        return jsonify({"error": str(exc)}), exc.status_code

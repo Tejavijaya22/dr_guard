@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { FileText, Download, Loader2, PlusCircle, Mail, CheckCircle2 } from 'lucide-react';
+import { FileText, Download, Loader2, PlusCircle, Mail, CheckCircle2, Trash2 } from 'lucide-react';
 import { useScreening } from '../context/ScreeningContext';
-import { generateReport, downloadReportBlob, emailReport } from '../services/api';
+import { generateReport, downloadReportBlob, emailReport, deleteReport } from '../services/api';
 
 export default function ReportsPage() {
   const { examinations, reloadActiveExam } = useScreening();
@@ -56,6 +56,19 @@ export default function ReportsPage() {
       a.download = rep.file_name || 'DRGuard_Report.pdf';
       a.click();
       URL.revokeObjectURL(url);
+    } catch (error) {
+      setErr(error.message);
+    }
+  };
+
+  const handleDeleteReport = async (examId, repId) => {
+    if (!window.confirm('Delete this PDF screening report?')) return;
+    setErr('');
+    setSuccessMsg('');
+    try {
+      await deleteReport(repId);
+      await reloadActiveExam(examId);
+      setSuccessMsg('Screening report deleted.');
     } catch (error) {
       setErr(error.message);
     }
@@ -149,14 +162,22 @@ export default function ReportsPage() {
                   <div className="pt-2 border-t border-slate-100 space-y-1.5">
                     <div className="text-[11px] font-semibold text-slate-500">Previously Generated Reports</div>
                     {reps.map((r) => (
-                      <div key={r.id} className="flex items-center justify-between text-xs bg-slate-50 px-3 py-2 rounded-lg border border-slate-200">
+                      <div key={r.id} className="flex items-center justify-between gap-2 text-xs bg-slate-50 px-3 py-2 rounded-lg border border-slate-200">
                         <span className="truncate">{r.file_name} • {new Date(r.created_at).toLocaleString()}</span>
-                        <button
-                          onClick={() => handleDownloadExisting(r)}
-                          className="inline-flex items-center gap-1 text-violet-700 font-semibold hover:underline"
-                        >
-                          <Download className="w-3.5 h-3.5" /> Download
-                        </button>
+                        <div className="flex items-center gap-3 shrink-0">
+                          <button
+                            onClick={() => handleDownloadExisting(r)}
+                            className="inline-flex items-center gap-1 text-violet-700 font-semibold hover:underline"
+                          >
+                            <Download className="w-3.5 h-3.5" /> Download
+                          </button>
+                          <button
+                            onClick={() => handleDeleteReport(ex.id, r.id)}
+                            className="inline-flex items-center gap-1 text-red-600 font-semibold hover:underline"
+                          >
+                            <Trash2 className="w-3.5 h-3.5" /> Delete
+                          </button>
+                        </div>
                       </div>
                     ))}
                   </div>

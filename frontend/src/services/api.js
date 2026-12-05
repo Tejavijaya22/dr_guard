@@ -5,7 +5,7 @@ const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api';
 
 export const api = axios.create({
   baseURL: API_BASE,
-  timeout: 45000,
+  timeout: 120000,
 });
 
 api.interceptors.request.use(async (config) => {
@@ -73,6 +73,8 @@ export const emailReport = (examId, deliveryMode = 'attachment') =>
   api.post(`/reports/email/${examId}`, { delivery_mode: deliveryMode }).then((r) => r.data);
 export const downloadReportBlob = (reportId) =>
   api.get(`/reports/${reportId}/download`, { responseType: 'blob' }).then((r) => r.data);
+export const deleteReport = (reportId) =>
+  api.delete(`/reports/${reportId}`).then((r) => r.data);
 
 // Doctor
 export const getDoctorCases = () => api.get('/doctor/cases').then((r) => r.data);

@@ -691,6 +691,12 @@ FOR INSERT WITH CHECK (
     OR public.is_admin()
 );
 
+DROP POLICY IF EXISTS "reports_delete_own" ON public.reports;
+CREATE POLICY "reports_delete_own" ON public.reports
+FOR DELETE USING (
+    patient_id = public.current_profile_id() OR public.is_admin()
+);
+
 -- Research tables (authenticated read for hospital/doctor/admin/research, admin write)
 DROP POLICY IF EXISTS "fl_rounds_select" ON public.federated_training_rounds;
 CREATE POLICY "fl_rounds_select" ON public.federated_training_rounds
